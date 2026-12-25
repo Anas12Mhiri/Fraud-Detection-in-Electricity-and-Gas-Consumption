@@ -1,0 +1,40 @@
+﻿feature,famille,definition,justification,type,valeur_par_defaut,médiane target=0,médiane target=1,AUC
+disrict,Profil,Code du district (nom de colonne d'origine),Taux de fraude différent selon le district (EDA),code catégoriel,aucune,,,
+client_catg,Profil,Code de la catégorie du client,La catégorie 51 a un taux de fraude plus élevé (EDA),code catégoriel,aucune,,,
+region,Profil,Code de la région,Taux de fraude différent selon la région (EDA),code catégoriel,aucune,,,
+annee_creation,Profil,Année de création du client,Ancienneté du client,entier,0,2005.0,2002.0,0.427
+nb_factures,Historique,Nombre total de factures,Plus élevé chez les fraudeurs (EDA),entier,0,29.0,41.0,0.659
+duree_historique_mois,Historique,Mois entre la première et la dernière facture,Durée d'observation du client,réel,0,107.852,155.519,0.652
+mois_depuis_derniere_facture,Historique,Mois entre la dernière facture et la date de référence,Client encore actif ou non,réel,0,3.844,2.989,0.422
+delai_premiere_facture_mois,Historique,Mois entre la création du client et sa première facture (négatif si la facture précède),Historique manquant ou incohérent,réel,0,10.447,47.963,0.569
+duree_facture_moyenne,Historique,"Durée moyenne d'une facture, en mois",Rythme de facturation,réel,0,4.2,4.211,0.502
+part_factures_longues,Historique,Part des factures couvrant plus de 4 mois,Relevés manqués ou retardés,réel,0,0.077,0.081,0.527
+ecart_max_entre_factures,Historique,"Plus long intervalle entre deux dates de facture, en mois",Interruption de la facturation,réel,0,8.279,11.498,0.609
+nb_factures_elec,Historique,Nombre de factures (électricité),0 = pas de contrat pour cette énergie,entier,0,22.0,32.0,0.658
+conso_moyenne_elec,Consommation,Consommation mensuelle moyenne (électricité),Niveau de consommation,réel,0,112.789,137.714,0.598
+conso_mediane_elec,Consommation,Consommation mensuelle médiane (électricité),"Niveau habituel, peu sensible aux extrêmes",réel,0,102.875,118.125,0.568
+conso_max_elec,Consommation,Consommation mensuelle maximale (électricité),Pic de consommation,réel,0,244.5,391.125,0.671
+conso_variation_elec,Consommation,Écart-type divisé par la moyenne de la consommation mensuelle (électricité),Irrégularité de la consommation,réel,0,0.531,0.672,0.61
+part_conso_nulle_elec,Consommation,Part des factures à consommation nulle (électricité),Compteur bloqué ou logement vide,réel,0,0.0,0.025,0.551
+ratio_recent_elec,Consommation,"Consommation mensuelle des 24 derniers mois du client / période précédente, limitée à 5 (électricité)",Évolution récente (< 1 = baisse),réel,1,1.0,1.034,0.533
+chute_annuelle_max_elec,Consommation,"Plus forte baisse relative d'une année facturée à la suivante, entre 0 et 1 (électricité)",Une chute peut signaler un compteur trafiqué,réel,0,0.445,0.635,0.641
+nb_factures_gaz,Historique,Nombre de factures (gaz),0 = pas de contrat pour cette énergie,entier,0,0.0,13.0,0.587
+conso_mediane_gaz,Consommation,Consommation mensuelle médiane (gaz),"Niveau habituel, peu sensible aux extrêmes",réel,0,0.0,2.75,0.576
+conso_max_gaz,Consommation,Consommation mensuelle maximale (gaz),Pic de consommation,réel,0,0.0,26.0,0.582
+conso_variation_gaz,Consommation,Écart-type divisé par la moyenne de la consommation mensuelle (gaz),Irrégularité de la consommation,réel,0,0.0,0.327,0.567
+part_conso_nulle_gaz,Consommation,Part des factures à consommation nulle (gaz),Compteur bloqué ou logement vide,réel,0,0.0,0.0,0.545
+ratio_recent_gaz,Consommation,"Consommation mensuelle des 24 derniers mois du client / période précédente, limitée à 5 (gaz)",Évolution récente (< 1 = baisse),réel,1,1.0,1.0,0.503
+chute_annuelle_max_gaz,Consommation,"Plus forte baisse relative d'une année facturée à la suivante, entre 0 et 1 (gaz)",Une chute peut signaler un compteur trafiqué,réel,0,0.0,0.107,0.579
+part_niveau_2,Consommation,Part de la consommation totale facturée au niveau 2,Répartition entre les tranches,réel,0,0.011,0.069,0.636
+part_niveau_3,Consommation,Part de la consommation totale facturée au niveau 3,Répartition entre les tranches,réel,0,0.0,0.003,0.629
+part_niveau_4,Consommation,Part de la consommation totale facturée au niveau 4,Répartition entre les tranches,réel,0,0.0,0.0,0.591
+nb_compteurs,Compteurs,Nombre de numéros de compteur différents,"Remplacements de compteur, ou présence de deux énergies",entier,0,2.0,2.0,0.704
+nb_codes_compteur,Compteurs,Nombre de codes compteur différents,Changement de type de compteur,entier,0,1.0,2.0,0.629
+nb_tarifs,Compteurs,Nombre de types de tarif différents,Changement ou cumul de tarifs,entier,0,1.0,2.0,0.584
+part_statut_anormal,Compteurs,Part des factures dont counter_statue est différent de 0,État inhabituel du compteur,réel,0,0.0,0.0,0.551
+part_remarque_8,Compteurs,Part des factures avec reading_remarque = 8,Situation de relevé (sens du code non documenté),réel,0,0.143,0.194,0.606
+part_remarque_9,Compteurs,Part des factures avec reading_remarque = 9,Situation de relevé (sens du code non documenté),réel,0,0.277,0.3,0.532
+nb_passages_zero,Anomalies,Nombre de passages du compteur par zéro,Compteur arrivé à sa capacité maximale,entier,0,0.0,0.0,0.507
+nb_reculs_index,Anomalies,Nombre de reculs d'index,Retour en arrière du compteur,entier,0,0.0,0.0,0.5
+part_conso_incoherente,Anomalies,Part des factures dont la consommation diffère de plus de 1 % (et de plus d'une unité) de celle calculée avec les index,Correction ou estimation de la facture,réel,0,0.0,0.0,0.509
+part_ruptures_index,Anomalies,Part des factures dont l'index de départ diffère de l'index d'arrivée précédent,Facture manquante ou index modifié,réel,0,0.024,0.05,0.586

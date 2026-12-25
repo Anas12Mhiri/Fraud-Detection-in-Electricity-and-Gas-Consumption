@@ -1,0 +1,21 @@
+# Données brutes : trop volumineuses pour GitHub, à télécharger sur Kaggle
+*.csv
+*.zip
+
+# Exceptions : les fichiers produits par le notebook sont publiés
+!data_processed/*.csv
+
+# Fichiers temporaires de Jupyter et de Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers de l'éditeur et du système
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
