@@ -1,8 +1,8 @@
 # Nettoyage et création des features — Détection de fraude STEG
 
-Cette partie du projet (Personne 2) transforme les factures brutes de la STEG en une table propre, avec **une ligne par client**. Cette table sert ensuite à entraîner les modèles qui détectent les clients frauduleux (`target = 1`).
+Cette partie du projet  transforme les factures brutes de la STEG en une table propre, avec **une ligne par client**. Cette table sert ensuite à entraîner les modèles qui détectent les clients frauduleux (`target = 1`).
 
-Elle fait suite à l'analyse exploratoire (EDA, Personne 1) et prépare la modélisation (Personne 3).
+Elle fait suite à l'analyse exploratoire (EDA, Personne 1) et prépare la modélisation .
 
 ## Contenu du dossier
 
