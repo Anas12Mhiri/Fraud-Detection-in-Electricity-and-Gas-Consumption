@@ -1,0 +1,8 @@
+modèle,ROC-AUC,± ROC,PR-AUC,± PR,durée (s)
+Boosting C (63 feuilles),0.8763,0.006,0.3584,0.0082,40
+Boosting B (31 feuilles),0.8749,0.0062,0.3567,0.0077,31
+Boosting A (15 feuilles),0.8728,0.0059,0.3501,0.0059,34
+"Boosting B, classes pondérées",0.874,0.0062,0.3478,0.0068,32
+Forêt aléatoire,0.865,0.0061,0.3186,0.0144,115
+Régression logistique,0.826,0.0059,0.203,0.0077,8
+Naïf,0.5,0.0,0.0558,0.0,0
